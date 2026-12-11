@@ -8,3 +8,5 @@ __pycache__/
 
 # Environment Variables
 .env
+
+# Keep project-specific files out of Git
