@@ -12,3 +12,11 @@ def home():
         "message": "Welcome to BabyNest API",
         "status": "Running"
     }
+
+@app.get("/baby/profile")
+def baby_profile():
+    return {
+        "baby_name": "My Baby",
+        "gender": "Male",
+        "birth_weight": "3.7 kg"
+    }
