@@ -15,6 +15,8 @@ class WeightRecord(BaseModel):
     weight: float
     date: str
 
+baby_weights = []
+
 
 @app.get("/", response_model=HomeResponse)
 def home():
@@ -25,11 +27,21 @@ def home():
 
 @app.post("/baby/weight")
 def add_baby_weight(record: WeightRecord):
+
+    baby_weights.append({
+    "weight": record.weight,
+    "date": record.date
+    })
+    
     return{
         "message": "baby weight recoreded successfully",
         "weight": record.weight,
         "date": record.date
           }
+
+@app.get("/baby/weights")
+def get_baby_weights():
+    return baby_weights
 
 
 @app.get("/baby/profile")
