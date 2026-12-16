@@ -43,6 +43,13 @@ def add_baby_weight(record: WeightRecord):
 def get_baby_weights():
     return baby_weights
 
+@app.get("/baby/weight/latest")
+def get_latest_baby_weight():
+    if not baby_weights:
+        return {"message": "No weight records found"}
+
+    return baby_weights[-1]
+
 
 @app.get("/baby/profile")
 def baby_profile():
