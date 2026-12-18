@@ -63,5 +63,6 @@ def baby_profile():
     return {
         "baby_name": "My Baby",
         "gender": "Male",
-        "birth_weight": "3.7 kg"
+        "birth_weight": "3.7 kg",
+        "nickname": "swaraj"
     }
