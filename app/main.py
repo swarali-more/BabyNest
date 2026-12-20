@@ -54,7 +54,7 @@ def get_weight_count():
 @app.get("/baby/weight/latest")
 def get_latest_baby_weight():
     if not baby_weights:
-        return {"message": "No weight records found"}
+        return {"message": "No baby weight records available"}
 
     return baby_weights[-1]
 
