@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from pydantic import BaseModel
+from pydantic import BaseModel ,Field
 
 app = FastAPI(
     title="BabyNest API",
@@ -8,11 +8,13 @@ app = FastAPI(
 )
 
 class HomeResponse(BaseModel):
-    message: str
+    message: str = Field(min_length=2 , 
+                         max_length=100
+                        )
     status: str
 
 class WeightRecord(BaseModel):
-    weight: float
+    weight: float = Field(gt=0, le=30)
     date: str
 
 baby_weights = []
