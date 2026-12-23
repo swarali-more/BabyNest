@@ -36,7 +36,7 @@ def add_baby_weight(record: WeightRecord):
     })
     
     return{
-        "message": "baby weight recoreded successfully",
+        "message": "Baby weight recorded successfully",
         "weight": record.weight,
         "date": record.date,
         "unit": "kg"
