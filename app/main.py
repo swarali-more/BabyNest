@@ -31,8 +31,8 @@ def home():
 def add_baby_weight(record: WeightRecord):
 
     baby_weights.append({
-    "weight": record.weight,
-    "date": record.date
+            "weight": record.weight,
+            "date": record.date
     })
     
     return{
@@ -42,7 +42,7 @@ def add_baby_weight(record: WeightRecord):
         "unit": "kg"
           }
 
-@app.get("/baby/weights")
+@app.get("/baby/weights", tags=["Baby Weight"])
 def get_baby_weights():
     return baby_weights
 
