@@ -11,9 +11,12 @@ def get_audio_info():
             print("File Size:", audio_file.stat().st_size, "bytes")
 
             audio = MP4(audio_file)
-            duration = audio.info.length
 
+            duration = audio.info.length
             print("Audio Duration:", round(duration, 2), "seconds")
+
+            print("Sample Rate:", audio.info.sample_rate,"Hz")
+            print("Channels:",audio.info.channels)
 
         else:
             print("Audio file not found!")
