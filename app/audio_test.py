@@ -7,6 +7,7 @@ def get_audio_info():
     try:
         if audio_file.exists():
             print("Audio File:", audio_file.name)
+            print("File Extension:", audio_file.suffix)
             print("File Exists: True")
             print("File Size:", audio_file.stat().st_size, "bytes")
 
