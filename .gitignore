@@ -10,3 +10,6 @@ __pycache__/
 .env
 
 # Keep project-specific files out of Git
+
+# Ignore FFmpeg binaries
+tools/ffmpeg-9.1-essentials_build/
