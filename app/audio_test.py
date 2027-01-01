@@ -2,6 +2,7 @@ from pathlib import Path
 from mutagen.mp4 import MP4
 
 audio_file = Path("audio_samples/rec 1.m4a")
+print("Audio Format:", audio_file.suffix)
 
 def get_audio_info():
     try:
