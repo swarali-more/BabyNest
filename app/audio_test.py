@@ -3,6 +3,7 @@ from mutagen.mp4 import MP4
 
 audio_file = Path("audio_samples/rec 1.m4a")
 print("Audio Format:", audio_file.suffix)
+output_file = Path("audio_samples/rec_1_mono.wav")
 
 def get_audio_info():
     try:
